@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+highscores.json
+
+# Generated/dropped-in audio (keep the repo light); sounds/README.txt is tracked
+sounds/*.wav
+sounds/*.ogg
+sounds/*.mp3
