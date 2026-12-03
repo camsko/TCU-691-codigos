@@ -1,6 +1,6 @@
 # Códigos TCU-691
 
-Esta es una compilación de los prototipos del TCU TC-691 reunidos en la carpeta de SharePoint «Prototipos TC-691 2025». Incluye sus códigos y documentos, junto con programas recuperados de GitHub y juegos de MakeCode Arcade incorporados posteriormente. Cada proyecto cuenta con una carpeta para su código y otra para su documentación.
+Esta es una compilación de los prototipos del TCU TC-691 reunidos en la carpeta de SharePoint Prototipos TC-691 2025. Incluye sus códigos y documentos, junto con programas recuperados de GitHub y juegos de MakeCode Arcade incorporados posteriormente. Cada proyecto cuenta con una carpeta para su código y otra para su documentación.
 
 ## Programas y proyectos
 
